@@ -22,4 +22,4 @@
 
 ## Активность
 
-<a href="https://github.com/shadowboyyy#contributions"><img src="assets/activity.gif" width="1040" alt="Анимированная сетка публичных контрибуций на 29 ноября 2026 года. Открыть актуальный график на GitHub."></a>
+<a href="#js-contribution-activity-description"><img src="assets/activity.gif" width="1040" alt="Анимированная сетка публичных контрибуций на 29 ноября 2026 года. Открыть актуальный график на GitHub."></a>
